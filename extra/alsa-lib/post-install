@@ -1,0 +1,15 @@
+#!/bin/sh
+
+cat <<EOF
+
+################################
+
+NOTE: TROUBLESHOOTING
+
+# Problem: 'alsa cannot find card index ..'
+-> Verify .asoundrc lists correct output device.
+-> If using an external USB sound card try re-plugging USB cable.
+
+################################
+
+EOF
