@@ -343,7 +343,7 @@ if [ -b /dev/zram0 ]; then
     fi
 
     if ! [ -f /swapfile ]; then
-        # NOTE: Do not use 'dd' to create swapfile on zram as doing so will increase boottime.
+        # NOTE: The use of 'dd' to create swapfile on zram will increase boottime.
         #       A swapfile that is not on zram device can be added to /etc/fstab.
         #    -> 'fallocate'    created swapfile is supported on xfs with linux kernel 4.18 (see swapon.8).
         #    -> 'busybox dd'   bs=1024
