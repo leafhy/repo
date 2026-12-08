@@ -18,6 +18,12 @@ touch share/org.videolan.vlc.appdata.xml
     --disable-nls \
     --disable-zvbi \
     --enable-telx \
+    --enable-ogg \
+    --disable-oggspots \
+    --enable-flac \
+    --enable-faad \
+    --enable-vorbis \
+    --disable-tremor \
     --disable-rpath \
     --disable-samplerate \
     --disable-wayland \
@@ -35,6 +41,9 @@ touch share/org.videolan.vlc.appdata.xml
     --disable-gnutls \
     --disable-projectm \
     --disable-soxr \
+    --enable-264 \
+    --enable-26410b \
+    --enable-265 \
     --disable-notify \
     --disable-mod \
     --disable-mpc \
@@ -84,6 +93,8 @@ touch share/org.videolan.vlc.appdata.xml
     --disable-d3d11va \
     --disable-shout \
     --disable-gst-decode \
+    --enable-jpeg \
+    --enable-png \
     --disable-svg \
     --disable-svgdec \
     --disable-caca \
