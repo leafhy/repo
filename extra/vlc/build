@@ -68,6 +68,47 @@ touch share/org.videolan.vlc.appdata.xml
     --disable-v4l2 \
     --disable-mad \
     --enable-mpg123 \
+    --disable-bluray \
+    --disable-gme \
+    --disable-kate \
+    --disable-dav1d \
+    --disable-srt \
+    --disable-twolame \
+    --disable-fluidlite \
+    --disable-mmal \
+    --disable-vsxu \
+    --disable-tizen-audio \
+    --disable-spatialaudio \
+    --disable-libva \
+    --disable-dxva2 \
+    --disable-d3d11va \
+    --disable-shout \
+    --disable-gst-decode \
+    --disable-svg \
+    --disable-svgdec \
+    --disable-caca \
+    --disable-shine \
+    --disable-decklink \
+    --disable-vnc \
+    --disable-oss \
+    --disable-dc1394 \
+    --disable-dv1394 \
+    --disable-aribsub \
+    --disable-aribb25 \
+    --disable-nfs \
+    --disable-opencv \
+    --disable-aom \
+    --disable-matroska \
+    --disable-libcddb \
+    --disable-vpl \
+    --disable-sftp \
+    --disable-sid \
+    --disable-speex \
+    --disable-dvdread \
+    --disable-dvdnav \
+    --disable-postproc \
+    --disable-archive \
+    --disable-theora \
     --enable-merge-ffmpeg \
 # Uncomment to build without ffmpeg.
 #   --disable-avcodec \
@@ -88,3 +129,4 @@ rm -rf \
     "$1/usr/share/locale" \
     "$1/usr/share/metainfo" \
     "$1/usr/share/vlc"
+
