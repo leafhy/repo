@@ -17,7 +17,7 @@ touch share/org.videolan.vlc.appdata.xml
     --disable-libxml2 \
     --disable-nls \
     --disable-zvbi \
-    --disable-telx \
+    --enable-telx \
     --disable-rpath \
     --disable-samplerate \
     --disable-wayland \
