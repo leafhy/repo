@@ -109,6 +109,7 @@ touch share/org.videolan.vlc.appdata.xml
     --disable-postproc \
     --disable-archive \
     --disable-theora \
+    --disable-lirc \
     --enable-merge-ffmpeg \
 # Uncomment to build without ffmpeg.
 #   --disable-avcodec \
@@ -121,6 +122,7 @@ make install
 # Save 42MB.
 rm -rf \
     "$1/usr/bin/vlc-wrapper" \
+    "$1/usr/bin/rvlc" \
     "$1/usr/lib/vlc/"libcompat.*a \
     "$1/usr/lib/vlc/plugins/plugins.dat" \
     "$1/usr/share/applications" \
