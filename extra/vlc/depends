@@ -1,4 +1,12 @@
 faad2
 ffmpeg
 flac
+libjpeg-turbo
+libogg
+libpng
+libvorbis
+libvpx
+libmpg123
+ncurses
+opus
 sndio
