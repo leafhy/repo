@@ -35,6 +35,14 @@ touch share/org.videolan.vlc.appdata.xml
     --disable-avahi \
     --enable-run-as-root \
     --disable-fontconfig \
+    --disable-amf-scaler \
+    --disable-amf-enhancer \
+    --disable-amf-frc \
+    --disable-asdcp \
+    --disable-arm64 \
+    --disable-altivec \
+    --disable-crystalhd \
+    --disable-css \
     --enable-shared \
     --disable-static \
     --without-kde-solid \
@@ -45,6 +53,7 @@ touch share/org.videolan.vlc.appdata.xml
     --enable-26410b \
     --enable-265 \
     --disable-notify \
+    --disable-mtp \
     --disable-mod \
     --disable-mpc \
     --disable-librist \
