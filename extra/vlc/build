@@ -16,12 +16,18 @@ touch share/org.videolan.vlc.appdata.xml
     --disable-xcb \
     --disable-libxml2 \
     --disable-nls \
+    --disable-libass \
+    --disable-freetype \
+    --disable-harfbuzz \
+    --disable-udev \
     --disable-zvbi \
     --enable-telx \
     --enable-ogg \
     --disable-oggspots \
     --enable-flac \
     --enable-faad \
+    --enable-vpx \
+    --enable-opus \
     --enable-vorbis \
     --disable-tremor \
     --disable-rpath \
