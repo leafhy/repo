@@ -1,8 +1,40 @@
 #!/bin/sh -e
 
 ./bootstrap
+
+{
+    # Build faad statically.
+    CFLAGS="$CFLAGS --static -Wl,-static" \
+    LDFLAGS="$LDFLAGS -static" \
+    ./configure \
+        --prefix=/usr \
+        --without-xmms \
+        --without-mpeg4ip \
+        --without-drm \
+        --disable-dependency-tracking
+
+    make
+    make install
+    make clean
+}
+
+# Build faad dynamically.
 ./configure \
-    --prefix=/usr
+    --prefix=/usr \
+    --enable-shared \
+    --disable-static \
+    --without-xmms \
+    --without-mpeg4ip \
+    --without-drm \
+    --disable-dependency-tracking
 
 make
-make install
+make DESTDIR=$PWD/junk install
+
+install -m644 junk/usr/lib/libfaad.so.2.0.0     "$1/usr/lib"
+install -m644 junk/usr/lib/libfaad_drm.so.2.0.0 "$1/usr/lib"
+
+ln -s libfaad.so.2.0.0     "$1/usr/lib/libfaad.so"
+ln -s libfaad.so.2.0.0     "$1/usr/lib/libfaad.so.2"
+ln -s libfaad_drm.so.2.0.0 "$1/usr/lib/libfaad_drm.so"
+ln -s libfaad_drm.so.2.0.0 "$1/usr/lib/libfaad_drm.so.2"
