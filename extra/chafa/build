@@ -4,9 +4,30 @@
     --prefix=/usr \
     --enable-static \
     --disable-shared
+    --enable-Bsymbolic \
+    --disable-dependency-tracking \
+    --without-imagemagick \
+    --with-jpeg \
+    --without-svg \
+    --with-tiff \
+    --with-tools \
+    --with-webp \
+    --disable-gtk-doc \
+    --disable-gtk-doc-html \
+    --disable-gtk-doc-pdf \
+    --disable-man \
+    --disable-rpath \
+    --disable-shared \
+    --enable-static \
+    --without-pic \
+    --without-xml-catalog
 
 make
 make install
 
-# Remove docs.
+# Purge html docs due to --disable-gtk-doc-html being broken.
 rm -rf "$1/usr/share"
+
+
+
+
