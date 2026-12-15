@@ -27,7 +27,3 @@ make install
 
 # Purge html docs due to --disable-gtk-doc-html being broken.
 rm -rf "$1/usr/share"
-
-
-
-
