@@ -1,0 +1,37 @@
+#!/bin/sh -e
+
+./configure \
+    --prefix=/usr \
+    --disable-tools \
+    --disable-tests \
+    --disable-contrib \
+    --disable-docs \
+    --disable-sphinx \
+    --disable-ccitt \
+    --disable-packbits \
+    --disable-lzw \
+    --disable-thunder \
+    --disable-next \
+    --disable-logluv \
+    --disable-mdi \
+    --disable-zlib \
+    --disable-libdeflate \
+    --disable-pixarlog \
+    --disable-jpeg \
+    --disable-jpeg12 \
+    --disable-old-jpeg \
+    --disable-jbig \
+    --disable-lerc \
+    --disable-lzma \
+    --disable-zstd \
+    --disable-webp \
+    --disable-opengl \
+    --disable-strip-chopping \
+    --enable-shared \
+    --enable-static \
+    --enable-cxx \
+    --without-x \
+    --with-pic
+
+make
+make install
