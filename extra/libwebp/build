@@ -2,14 +2,22 @@
 
 ./configure \
     --prefix=/usr \
-    --disable-static \
+    --enable-static \
+    --enable-shared \
     --disable-tiff \
     --disable-gif \
     --disable-jpeg \
     --disable-png \
+    --disable-wic \
+    --disable-sdl \
+    --disable-neon \
+    --disable-neon-rtcd \
+    --disable-dependency-tracking \
     --enable-libwebpmux \
     --enable-libwebpdemux \
     --enable-libwebpdecoder
 
 make
 make install
+
+rmdir "$1/usr/bin"
