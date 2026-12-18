@@ -1,6 +1,6 @@
 #!/bin/sh -e
 
-# The 'version' file used in *this* package
+# The 'version' file in *this* package
 # uses the latest git commit hash which
 # can be accquired by running these commands
 # within the packages repository.

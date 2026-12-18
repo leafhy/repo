@@ -1,7 +1,11 @@
 #!/bin/sh -e
 
-# The apfs-fuse tarball is acquired from the
-# latest commit due to there being no release.
+# The 'version' file in *this* package
+# uses the latest git commit hash which
+# can be accquired by running these commands
+# within the packages repository.
+# -> git rev-parse HEAD
+# -> cat .git/refs/head/master
 
 export LDFLAGS="$LDFLAGS --static"
 
