@@ -1,5 +1,12 @@
 #!/bin/sh -e
 
+# The 'version' file used in *this* package
+# uses the latest git commit hash which
+# can be accquired by running these commands
+# within the packages repository.
+# -> git rev-parse HEAD
+# -> cat .git/refs/head/master
+
 sed -i 's+<ncursesw/ncurses.h>+<ncurses.h>+' stfl_internals.h
 sed -i 's+/usr/local+/usr+' Makefile.cfg
 
