@@ -2,7 +2,7 @@
 
 ver=2.7.0-beta.2
 
-tar xf ../../../../sources/caddy-bin/caddy_"$ver"_linux_amd64.tar.gz
+tar xf caddy_"$ver"_linux_amd64.tar.gz\?no-extract
 
 install -Dm755 caddy "$1/usr/bin/caddy"
 install -Dm644 Caddyfile-example "$1/etc/caddy/Caddyfile"

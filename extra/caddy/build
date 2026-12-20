@@ -1,7 +1,5 @@
 #!/bin/sh -e
 
-ver=2.7.6
-
 if [ "$(id -u)" != 0 ]; then
     printf '%s' '
 #####################################
@@ -15,9 +13,11 @@ if [ "$(id -u)" != 0 ]; then
     exit 1
 fi
 
+ver=2.7.6
+
 TMPDIR="$(mktemp -d -p .)"
 
-tar xf ../../../../sources/caddy/caddy_"$ver"_src.tar.gz -C "$TMPDIR"
+tar xf caddy_"$ver"_src.tar.gz\?no-extract -C "$TMPDIR"
 
 cd "$TMPDIR/cmd/caddy"
 
