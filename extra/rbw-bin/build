@@ -2,6 +2,6 @@
 
 ver=1.9.0
 
-tar xf ../../../../sources/rbw-bin/rbw_"$ver"_linux_amd64.tar.gz
+tar xf rbw_"$ver"_linux_amd64.tar.gz\?no-extract
 
 install -Dm755 -t "$1/usr/bin" rbw rbw-agent
