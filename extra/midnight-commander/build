@@ -10,4 +10,4 @@
 make
 make install
 
-rm -f "$/usr/lib/mc/*.csh"
+rm -f "$1/usr/lib/mc/"*.csh
