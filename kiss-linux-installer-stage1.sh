@@ -306,6 +306,9 @@ for i in \`seq 1 7\`; do
     setfont /usr/share/consolefonts/Tamsyn8x16r.psf.gz -C /dev/tty\$i
 done
 
+# Enable micro editor keybinds for console.
+[ -f /usr/share/micro/supplemental.kmap ] && loadkeys /usr/share/micro/supplemental.kmap
+
 # Setup network
 log "Setting up network..."
 ip link set dev eth0 up
