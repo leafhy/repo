@@ -1,0 +1,24 @@
+#!/bin/sh
+
+if command -v loadkeys; then
+    loadkeys /usr/share/micro/supplemental.kmap
+fi
+
+cat << EOF
+
+################################
+
+NOTE: Add this to .profile
+      to allow micro to use
+      Alt-arrows, Shift-arrows, Crtl-Shift-arrows.
+
+-> alias micro="micro -xterm true|on"
+
+NOTE: if loadkeys (kbd) is installed
+      the supplemental.kmap file
+      will have been loaded,
+      it will also be loaded at boottime.
+
+################################
+
+EOF
