@@ -307,7 +307,7 @@ for i in \`seq 1 7\`; do
 done
 
 # Enable micro editor keybinds for console.
-if command -v loadkeys; then
+if [ -x "$(command -v loadkeys)" ]; then
     [ -f /usr/share/micro/supplemental.kmap ] && loadkeys /usr/share/micro/supplemental.kmap
 fi
 
